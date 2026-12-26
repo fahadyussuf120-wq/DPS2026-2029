@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mfuko wa Darasa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1>Mfuko wa Darasa</h1><small id="who">Darasa la 26DPS</small></div>
+  <div><button id="themeBtn" class="ghost small" type="button">Mwanga / Giza</button> <button id="logoutBtn" class="ghost small" type="button" hidden>Toka</button></div>
+</header>
+<nav id="nav" hidden>
+  <button type="button" data-tab="dashboard">Muhtasari</button>
+  <button type="button" data-tab="payments">Michango</button>
+  <button type="button" data-tab="expenses">Matumizi</button>
+  <button type="button" data-tab="students">Wanafunzi</button>
+  <button type="button" data-tab="more">Zaidi</button>
+</nav>
+<main id="view"></main>
+
+<dialog id="modal">
+  <form id="modalForm">
+    <h2 id="modalTitle"></h2>
+    <div id="modalBody"></div>
+    <div class="row end">
+      <button type="button" class="ghost" id="modalCancel">Funga</button>
+      <button type="submit" id="modalOk">Hifadhi</button>
+    </div>
+  </form>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
